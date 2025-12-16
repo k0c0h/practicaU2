@@ -1,0 +1,12 @@
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,8,1.314,2.057,0.638794,0.0798493
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,4,0.415,0.942,0.440552,0.110138
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,8,0.0479999,0.0870001,0.551722,0.0689652
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,8,15.223,30.024,0.507028,0.0633785
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,8,0.251,0.213,1.1784,0.147301
+Modo,Hilos,TiempoSec,TiempoPar,Speedup,Eficiencia
+Paralelo,8,63.066,7.993,7.89015,0.986269
